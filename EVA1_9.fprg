@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value="EVA1_9"/>
+        <attribute name="authors" value="acer"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-02 05:32:05 p. m."/>
+        <attribute name="created" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDktMDI7MDU6Mjc6MzYgcC4gbS47MjQxMg=="/>
+        <attribute name="edited" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDktMDI7MDU6MzI6MDUgcC4gbS47MTsyNTEy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="NOMBRE" type="String" array="False" size=""/>
+            <output expression="&quot;INTRODUCE TU NOMBRE COMPLETO&quot;" newline="True"/>
+            <input variable="NOMBRE"/>
+            <output expression="&quot;EL NOMBRE CAPTURADO ES:&quot;" newline="True"/>
+            <output expression="NOMBRE" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
